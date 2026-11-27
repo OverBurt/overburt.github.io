@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pagina non trovata</title>
+  <meta name="robots" content="noindex" />
+  <script>
+    // Qualsiasi vecchio indirizzo del gioco (/xmas-26/...) porta al gioco nel nuovo indirizzo.
+    if (location.pathname.toLowerCase().startsWith('/xmas-26')) {
+      location.replace('https://overmob.github.io/xmas-26/' + location.search + location.hash);
+    }
+  </script>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0b1230; color: #e8eeff;
+           font: 18px/1.5 system-ui, sans-serif; text-align: center; padding: 24px; box-sizing: border-box; }
+    a { color: #ffd36b; }
+  </style>
+</head>
+<body>
+  <p>Pagina non trovata.<br /><a href="https://overmob.github.io/xmas-26/">Gioca a Biglietto d'auguri - GAME</a></p>
+</body>
+</html>
